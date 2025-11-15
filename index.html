@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+  <title>CELEBRARE</title>
+</head>
+
+<body>
+  <div class="heroPage">
+    <button class="button prevButton">&lt;</button>
+    <swiper-container slides-per-view="1" pagination="true" class="my-swiper">
+      <swiper-slide>
+        <div class="content" id="slide1">
+          Prabhjot Singh Saini
+          +91 7566069999
+          <div class="resize-handle" aria-hidden="true"></div>
+        </div>
+      </swiper-slide>
+      <swiper-slide>
+        <div class="content" id="slide2">
+          slide 2
+          <div class="resize-handle" aria-hidden="true"></div>
+        </div>
+      </swiper-slide>
+      <swiper-slide>
+        <div class="content" id="slide3">
+          Thank you!
+          <div class="resize-handle" aria-hidden="true"></div>
+        </div>
+      </swiper-slide>
+    </swiper-container>
+
+    <button class="button nextButton">></button>
+
+    <div class="editingOptions">
+      <h3>MORE EDIT OPTION</h3>
+
+      <button class="addText">T add text</button>
+
+      <br><br>
+      <label>Size:</label>
+      <input type="number" class="fontSizeInput" min="8" max="200" value="24">
+
+      <br><br>
+      <label>Color:</label>
+      <input type="color" class="fontColorInput">
+
+      <br><br>
+      <label>Font:</label>
+      <select class="fontFamilyInput">
+        <option value="Arial">Arial</option>
+        <option value="Times New Roman">Times New Roman</option>
+        <option value="Georgia">Georgia</option>
+        <option value="Courier New">Courier New</option>
+        <option value="Verdana">Verdana</option>
+      </select>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

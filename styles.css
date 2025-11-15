@@ -1,0 +1,55 @@
+.heroPage {
+    padding-top: 6%;
+    padding-left: 20%;
+    padding-right: 20%;
+    text-align: center;
+}
+
+.button {
+    float: left;
+    margin-top: 200px;
+}
+
+.editingOptions {
+    float: left;
+    margin-left: 25px;
+}
+
+swiper-slide {
+    box-sizing: border-box;
+    border: 5px solid;
+}
+
+swiper-container {
+    width: 270px;
+    height: 466px;
+    float: left;
+}
+
+.content {
+    position: absolute;
+    padding: 5px 10px;
+    border: 1px dashed transparent;
+    font-size: 24px;
+    cursor: text;
+    user-select: text;
+}
+
+.content.selected {
+    border-color: black;
+}
+
+.resize-handle {
+    width: 12px;
+    height: 12px;
+    background: black;
+    position: absolute;
+    bottom: -6px;
+    right: -6px;
+    cursor: nwse-resize;
+    display: none;
+}
+
+.content.selected .resize-handle {
+    display: block;
+}
